@@ -19,3 +19,19 @@ body {
   background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.contenedor{
+  background:blue;
+  height:100vh
+}
+.per{
+  color:white;
+}
+
+.link{
+  background:green;
+  border-radius:10px solid black;
+  width:100px;
+  height:40px
+}
+
